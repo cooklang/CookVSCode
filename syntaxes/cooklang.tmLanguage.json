@@ -32,13 +32,18 @@
               "name": "punctuation.definition.frontmatter.begin.cooklang"
             }
           },
+          "end": "^(-{3}|\\.{3})\\s*$",
+          "endCaptures": {
+            "0": {
+              "name": "punctuation.definition.frontmatter.end.cooklang"
+            }
+          },
           "contentName": "meta.embedded.block.frontmatter",
           "patterns": [
             {
               "include": "source.yaml"
             }
-          ],
-          "while": "^(?!(-{3}|\\.{3})\\s*$)"
+          ]
         }
       ]
     },
